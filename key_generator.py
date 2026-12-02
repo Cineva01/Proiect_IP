@@ -9,4 +9,4 @@ def generate_key():
 
     return key
 
-print(generate_key())
+#print(generate_key()) #verificare

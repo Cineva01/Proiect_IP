@@ -1,6 +1,13 @@
 import os
-import pathlib
+from pathlib import Path
+import psutil
 
 def detect_usb():
+    
 
-    return True
+    for i in directory:
+
+
+detect_usb()
+
+#un file explorer simplu in terminal
