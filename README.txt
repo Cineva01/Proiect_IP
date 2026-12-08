@@ -12,8 +12,13 @@ psutil.disk_partitions() cauta directories in calculator
 .device numele directory
 .opts arata daca este removable sau fix
 
+.append() adauga un element la sfarsitul listei
+
 version 1.0
 -key_generator creat
 
 version 1.1
 -file_explorer creat(trebuie imbunatatit)
+
+version 1.2 
+-inceperea fisierului encrypt.py
