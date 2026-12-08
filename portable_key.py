@@ -1,6 +1,6 @@
 import os
 import psutil
-from key_generator import generate_key
+from encrypt import encrypt
 
 def detect_usb():
     usb = psutil.disk_partitions()
@@ -21,7 +21,7 @@ def find_key():
 def write_key():
     usb = detect_usb()
     if usb != None and find_key() != True:
-        key = generate_key()
+        key = encrypt()
         path = os.path.join(usb,'key.txt')
         file = open(path, 'w')
         file.write(key)
